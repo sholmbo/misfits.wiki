@@ -17,6 +17,7 @@
     * [`velocity.gaussians`](Velocities-from-Gaussians) - `Measure velocities by fitting Gaussians to sections of the spectrum.`
     * [`width.pew`](pseudo-Equivalent-Widths) - `Measure pEW by connecting maxima in the smoothed spectrum.`
     * [`width.shallowpew`](Shallow-pseudo-Equivalent-Widths) - `Define pEWs by fitting the continuum on each side of the feature.`
+    * [`width.gaussians`](Velocities-from-Gaussians) - `Measure widths by fitting Gaussians to sections of the spectrum.`
 
 * Uncertainty estimate methods
     * [`propagation`](Error-propagation) - `Get errors from propagation of uncertainty.`
